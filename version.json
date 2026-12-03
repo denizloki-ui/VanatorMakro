@@ -1,0 +1,9 @@
+{
+    "version":  "1.0.0",
+    "name":  "Vanator Macro v1.0.0",
+    "release_notes":  "Vanator Macro v1.0.0 - Themida64 korumasi, sunucu tarafli RSA-2048 lisans dogrulama, RAM ici calisma ve WinHTTP SHA-256 otomatik guncelleme sistemi.",
+    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.0.0/VanatorMacro_Setup.exe",
+    "sha256":  "15d2f081ffcf7d70efeaa763510380b7cd48e88ab6b4e66e71fbd24175b5cec6",
+    "mandatory":  false,
+    "published_at":  "2026-12-04"
+}
