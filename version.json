@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.3",
-    "name":  "Vanator Macro v1.0.3",
-    "release_notes":  "Vanator Macro v1.0.3 - Sunucu JSON lifetime anahtar/deger cakismasi (ExtractJsonBool FindJsonKeyValuePos) ve SHA-256/512 + izole CEF root_cache_path duzeltmeleri.",
-    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.0.3/VanatorMacro_Setup.exe",
-    "sha256":  "b1396218a56423e3d28c66d12152bc2213d9ec68f298a1cfa260f861024ce08f",
+    "version":  "1.0.4",
+    "name":  "Vanator Macro v1.0.4",
+    "release_notes":  "Acilis kasma, kilitlenme ve kapanma duzeltmeleri (KeyHook ayri mesaj thread\u0027i, Themida Win11 VBS/Hyper-V uyumlulugu, Aegis false-positive/IPC temizligi, UI-thread pencere boyutlandirma) ve sessiz oto-guncelleme (taskkill /T \u0026 explorer.exe) iyilestirmeleri.",
+    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.0.4/VanatorMacro_Setup.exe",
+    "sha256":  "3122ce23c56e0595c564ef1506b743478fb384841c25a6a50dcc0c0dfa58493b",
     "mandatory":  false,
     "published_at":  "2026-12-06"
 }
