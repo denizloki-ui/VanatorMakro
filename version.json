@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.1",
-    "name":  "Vanator Macro v1.0.1",
-    "release_notes":  "Vanator Macro v1.0.1 - Pencere sinifi skCrypt omru ve izole per-session CEF root_cache_path duzeltmesi (CEF Init Error ve acilista sessiz kapanma fixlendi).",
-    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.0.1/VanatorMacro_Setup.exe",
-    "sha256":  "da4a68989c66ef921e739cba9be9cbf5654aa93916d344db4f3fea777869a47b",
+    "version":  "1.0.2",
+    "name":  "Vanator Macro v1.0.2",
+    "release_notes":  "Vanator Macro v1.0.2 - Obfuscation.hpp SHA-256 ve SHA-512 bit-sayaci hatasi duzeltildi (Sunucu imza dogrulamasi ve guncelleme SHA-256 butunluk kontrolu duzeltildi).",
+    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.0.2/VanatorMacro_Setup.exe",
+    "sha256":  "eb544fc528de3090628ab873fcb688170f9ae280e7b83836f71fb3c71372e498",
     "mandatory":  false,
     "published_at":  "2026-12-06"
 }
