@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.4",
-    "name":  "Vanator Macro v1.0.4",
-    "release_notes":  "Acilis kasma, kilitlenme ve kapanma duzeltmeleri (KeyHook ayri mesaj thread\u0027i, Themida Win11 VBS/Hyper-V uyumlulugu, Aegis false-positive/IPC temizligi, UI-thread pencere boyutlandirma) ve sessiz oto-guncelleme (taskkill /T \u0026 explorer.exe) iyilestirmeleri.",
-    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.0.4/VanatorMacro_Setup.exe",
-    "sha256":  "3122ce23c56e0595c564ef1506b743478fb384841c25a6a50dcc0c0dfa58493b",
-    "mandatory":  false,
-    "published_at":  "2026-12-06"
+    "version":  "1.0.5",
+    "name":  "Vanator Macro v1.0.5",
+    "release_notes":  "Kasma (%19-\u003e%0.39 CPU), arayuz kapanma (Aegis/minhook/VerifyAntiAttach/TM_CHECK_INTEGRITY/CEF recovery) ve key imza dogrulama (IPv6/proxy/CA/koruma ayirimi) duzeltmeleri.",
+    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.0.5/VanatorMacro_Setup.exe",
+    "sha256":  "d3ccc03d1db363b3c44d66d7e259845e98fa2a59355a518249186fb211f8cdaa",
+    "mandatory":  true,
+    "published_at":  "2026-12-07"
 }
