@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.5",
-    "name":  "Vanator Macro v1.0.5",
-    "release_notes":  "Kasma (%19-\u003e%0.39 CPU), arayuz kapanma (Aegis/minhook/VerifyAntiAttach/TM_CHECK_INTEGRITY/CEF recovery) ve key imza dogrulama (IPv6/proxy/CA/koruma ayirimi) duzeltmeleri.",
-    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.0.5/VanatorMacro_Setup.exe",
-    "sha256":  "d3ccc03d1db363b3c44d66d7e259845e98fa2a59355a518249186fb211f8cdaa",
+    "version":  "1.0.6",
+    "name":  "Vanator Macro v1.0.6",
+    "release_notes":  "chrome_elf.dll delay-load, CEF DLL imzalama ve kurulum dogrulama duzeltmesi",
+    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.0.6/VanatorMacro_Setup.exe",
+    "sha256":  "154a00a8f6696476b67b0b90054fc9839b88c63e55fb9f5a2c0b7a1e90a9663c",
     "mandatory":  true,
-    "published_at":  "2026-12-07"
+    "published_at":  "2026-12-12"
 }
