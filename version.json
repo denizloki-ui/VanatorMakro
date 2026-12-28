@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.6",
-    "name":  "Vanator Macro v1.0.6",
-    "release_notes":  "chrome_elf.dll delay-load, CEF DLL imzalama ve kurulum dogrulama duzeltmesi",
-    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.0.6/VanatorMacro_Setup.exe",
-    "sha256":  "154a00a8f6696476b67b0b90054fc9839b88c63e55fb9f5a2c0b7a1e90a9663c",
-    "mandatory":  true,
-    "published_at":  "2026-12-12"
+    "version":  "1.1.0",
+    "name":  "Vanator Macro v1.1.0",
+    "release_notes":  "Vanator Macro v1.1.0 - Server-side mk_v2 patterns \u0026 AEAD, 26-root TLS pinning, LiveSync telemetry, TLS callback \u0026 Authenticode updater verification",
+    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.1.0/VanatorMacro_Setup.exe",
+    "sha256":  "616d21d5f109956380dbd45af7be7f57bd216f1e4ef16baf9758fd5bdb2ba269",
+    "mandatory":  false,
+    "published_at":  "2026-12-28"
 }
