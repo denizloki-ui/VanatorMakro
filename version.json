@@ -1,9 +1,10 @@
 {
-    "version":  "1.1.3",
-    "name":  "Vanator Macro v1.1.3",
-    "release_notes":  "v1.1.3: 5 sn otomatik kurulum sayaci (Simdi Guncelle kaldirildi) ve cevrimdisi PC Kontrol acilis senkronizasyonu",
-    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.1.3/VanatorMacro_Setup.exe",
-    "sha256":  "0c986ec717b959eec2e652a085178c7a98ed59200520cebdc9523f9ea51eb049",
-    "mandatory":  false,
-    "published_at":  "2026-12-28"
+    "version":  "1.1.4",
+    "name":  "Vanator Macro v1.1.4",
+    "release_notes":  "[Zorunlu / Mandatory] v1.1.4: Atomik .part indirme + cift indirme yarisi duzeltmesi + server manifest/mirror fallback",
+    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.1.4/VanatorMacro_Setup.exe",
+    "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorMacro_Setup.exe",
+    "sha256":  "b14fc18258b4f44a8bcc76d20e69291b35cac2feca33f41e0521a023f13f8cbb",
+    "mandatory":  true,
+    "published_at":  "2026-12-29"
 }
