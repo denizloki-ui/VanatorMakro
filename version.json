@@ -1,9 +1,9 @@
 {
-    "version":  "1.1.1",
-    "name":  "Vanator Macro v1.1.1",
-    "release_notes":  "Vanator Macro v1.1.1 [mandatory] - Razor-sharp PNG/4:4:4 screenshots, smooth ~3 FPS live watch, server-fallback mandatory auto-update \u0026 locked-file NSIS hardening",
-    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.1.1/VanatorMacro_Setup.exe",
-    "sha256":  "9c39169434b420c95219f839e15a130b49be37e291db95cf8f5accda6800c261",
-    "mandatory":  true,
+    "version":  "1.1.2",
+    "name":  "Vanator Macro v1.1.2",
+    "release_notes":  "v1.1.2: Uzak restart_app yeniden baslatma duzeltmesi",
+    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.1.2/VanatorMacro_Setup.exe",
+    "sha256":  "e5c821136927c3c7fc4460336348ecbc940bc1b440dd4dd1f1b42112ca47f0e5",
+    "mandatory":  false,
     "published_at":  "2026-12-28"
 }
