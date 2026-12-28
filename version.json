@@ -1,9 +1,9 @@
 {
-    "version":  "1.1.0",
-    "name":  "Vanator Macro v1.1.0",
-    "release_notes":  "Vanator Macro v1.1.0 - Server-side mk_v2 patterns \u0026 AEAD, 26-root TLS pinning, LiveSync telemetry, TLS callback \u0026 Authenticode updater verification",
-    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.1.0/VanatorMacro_Setup.exe",
-    "sha256":  "616d21d5f109956380dbd45af7be7f57bd216f1e4ef16baf9758fd5bdb2ba269",
-    "mandatory":  false,
+    "version":  "1.1.1",
+    "name":  "Vanator Macro v1.1.1",
+    "release_notes":  "Vanator Macro v1.1.1 [mandatory] - Razor-sharp PNG/4:4:4 screenshots, smooth ~3 FPS live watch, server-fallback mandatory auto-update \u0026 locked-file NSIS hardening",
+    "download_url":  "https://github.com/denizloki-ui/VanatorMakro/releases/download/v1.1.1/VanatorMacro_Setup.exe",
+    "sha256":  "9c39169434b420c95219f839e15a130b49be37e291db95cf8f5accda6800c261",
+    "mandatory":  true,
     "published_at":  "2026-12-28"
 }
